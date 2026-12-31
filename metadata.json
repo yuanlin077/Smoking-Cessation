@@ -1,0 +1,6 @@
+{
+  "name": "HentiRokok TelePharm",
+  "description": "Standardised smoking cessation teleconsultation counselling module and clinical reference for Malaysian pharmacists, aligned with Malaysia CPG 2025 and KKM NDMaPS 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
